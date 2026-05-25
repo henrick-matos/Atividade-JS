@@ -1,0 +1,23 @@
+.bloco{
+    background-color: rgb(21, 255, 0);
+    width: 100px;
+    height: 100px;
+    padding: 150px;
+    border: 2px solid rgb(255, 0, 0);
+}
+
+.classe1{
+    width: 100px;
+    height: 100px;
+    padding: 150px;
+    border: 1px solid black;
+}
+.classe2{
+    background-color: rgb(255, 0, 0);
+    border: 2px solid rgb(255, 0, 255);
+}
+.classe3{
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 25px;
+}
